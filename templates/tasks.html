@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Your Tasks</h2>
+<ul>
+    {% for task in tasks %}
+        <li>{{ task }}</li>
+    {% else %}
+        <li>No tasks added yet.</li>
+    {% endfor %}
+</ul>
+{% endblock %}
